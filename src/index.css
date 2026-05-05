@@ -1,0 +1,39 @@
+.home{
+    height: 100vh;
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+
+}
+.about{
+    height: 100vh;
+    background-color: brown;
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+    
+}
+.contact{
+    height: 100vh;
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+    
+}
+.login{
+    height: 100vh;
+    background-color: yellow;
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+    
+}
+.products{
+    background-color: cadetblue;
+    color: white;
+      text-align: center;
+    padding-top: 100px;
+   
+}
